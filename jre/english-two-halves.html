@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兩半才是一份答案 · 2025 英文卷 Set 2 — 教學場次 × Beck 復盤</title>
+<style>
+  :root{
+    --ink:#171614; --paper:#fbf9f4; --card:#ffffff; --muted:#6f6b62;
+    --rule:#e7e2d6; --accent:#8c2f22; --green:#2f5d50; --gold:#a9791f;
+    --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    line-height:1.72; font-size:16.5px; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:"Songti TC","Noto Serif TC",Georgia,"Times New Roman",serif; font-weight:600; letter-spacing:.01em}
+  .wrap{max-width:980px; margin:0 auto; padding:0 22px}
+
+  /* top bar */
+  .bar{position:sticky; top:0; z-index:20; background:rgba(251,249,244,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule)}
+  .bar-in{max-width:980px; margin:0 auto; padding:10px 22px; display:flex; align-items:center; gap:14px; flex-wrap:wrap}
+  .bar .mark{font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+  .langs{margin-left:auto; display:flex; gap:4px; background:#f2eee4; padding:3px; border-radius:999px}
+  .langs button{
+    border:0; background:transparent; color:var(--muted); font:inherit; font-size:13px;
+    padding:5px 12px; border-radius:999px; cursor:pointer; transition:.15s;
+  }
+  .langs button[aria-pressed="true"]{background:var(--ink); color:#fff}
+  .langs button:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+  /* hero */
+  .hero{padding:52px 0 26px; border-bottom:1px solid var(--rule)}
+  .kicker{font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); margin-bottom:16px}
+  h1{font-size:clamp(30px,4.6vw,46px); line-height:1.18; margin:0 0 12px}
+  .sub{font-size:clamp(15px,2vw,19px); color:var(--muted); font-family:Georgia,serif; font-style:italic; margin:0 0 26px}
+  .lede{font-size:18px; max-width:74ch; margin:0}
+  .lede strong{background:linear-gradient(transparent 62%, #f1e2b8 62%)}
+
+  /* chips */
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 0}
+  .chip{font-size:12.5px; letter-spacing:.02em; padding:6px 12px; border:1px solid var(--rule); border-radius:999px; background:#fff; color:#3d3a34}
+  .chip.hot{border-color:#d8b9ae; background:#fbf1ec; color:#7d2a1e}
+
+  /* sections */
+  section{padding:46px 0; border-bottom:1px solid var(--rule)}
+  .sec-head{display:flex; align-items:baseline; gap:14px; margin-bottom:6px}
+  .num{font-family:Georgia,serif; color:var(--gold); font-size:13px; letter-spacing:.2em}
+  h2{font-size:clamp(22px,3vw,30px); margin:0}
+  .sec-en{color:var(--muted); font-family:Georgia,serif; font-style:italic; margin:2px 0 24px; font-size:15px}
+  h3{font-size:19px; margin:0 0 6px}
+
+  /* cards */
+  .grid{display:grid; gap:16px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:760px){ .g2,.g3{grid-template-columns:1fr} }
+  .card{background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:20px 20px 18px; box-shadow:var(--shadow)}
+  .card .tag{display:inline-block; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:8px}
+  .card p{margin:.4em 0 0; font-size:15.5px; color:#33302b}
+  .card .quote{margin:.8em 0 0; padding-left:12px; border-left:2px solid var(--rule); font-family:Georgia,serif; font-style:italic; color:#4b473f; font-size:14.5px}
+
+  /* table */
+  .tbl-wrap{overflow-x:auto; border:1px solid var(--rule); border-radius:14px; background:#fff; box-shadow:var(--shadow)}
+  table{border-collapse:collapse; width:100%; min-width:620px; font-size:15px}
+  th,td{padding:13px 15px; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule)}
+  thead th{background:#f6f2e9; font-weight:600; font-size:13.5px; letter-spacing:.04em}
+  tbody tr:last-child td{border-bottom:0}
+  td.yes{color:var(--green); font-weight:600}
+  td.no{color:var(--accent); font-weight:600}
+  td.mid{color:var(--gold); font-weight:600}
+
+  /* callout */
+  .callout{border-left:3px solid var(--accent); background:#fdf4f0; padding:16px 18px; border-radius:0 12px 12px 0; margin-top:14px}
+  .callout p{margin:.35em 0 0; font-size:15.5px}
+
+  /* stats */
+  .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:8px}
+  @media(max-width:620px){ .stats{grid-template-columns:1fr} }
+  .stat{background:#fff; border:1px solid var(--rule); border-radius:14px; padding:22px; box-shadow:var(--shadow)}
+  .stat .big{font-family:Georgia,serif; font-size:44px; line-height:1; color:var(--accent)}
+  .stat .big.alt{color:var(--green)}
+  .stat .lab{font-size:13.5px; color:var(--muted); margin-top:8px}
+
+  /* steps */
+  .steps{margin-top:8px; border-left:2px solid var(--rule); padding-left:22px; display:grid; gap:18px}
+  .step{position:relative}
+  .step::before{content:""; position:absolute; left:-29px; top:7px; width:12px; height:12px; border-radius:50%; background:#fff; border:2px solid var(--accent)}
+  .step .t{font-family:Georgia,serif; font-size:13px; letter-spacing:.08em; color:var(--accent); text-transform:uppercase}
+  .step h3{margin:2px 0 4px; font-size:17.5px}
+  .step p{margin:0; font-size:15.5px; color:#33302b}
+
+  /* traps */
+  .traps{list-style:none; padding:0; margin:8px 0 0; display:grid; gap:10px}
+  .traps li{background:#fff; border:1px solid var(--rule); border-radius:12px; padding:14px 16px 14px 44px; position:relative; font-size:15.5px}
+  .traps li::before{content:"✕"; position:absolute; left:16px; top:13px; color:var(--accent); font-weight:700}
+
+  /* footer */
+  footer{padding:40px 0 70px; color:var(--muted); font-size:14px}
+  footer a{color:var(--accent); text-decoration:none; border-bottom:1px solid #e0c9c2}
+  footer a:hover{border-bottom-color:var(--accent)}
+  .src{display:grid; gap:6px; margin:10px 0 22px}
+  .note{background:#f6f2e9; border-radius:12px; padding:16px 18px; color:#3d3a34; font-size:14.5px}
+
+  /* language switching */
+  body[data-lang="zh"] .en{display:none}
+  body[data-lang="en"] .zh{display:none}
+  body[data-lang="both"] .en{display:block; font-size:.92em; color:var(--muted); margin-top:.35em}
+  body[data-lang="en"] .hero h1 .zh{display:none}
+
+  @media print{
+    .bar,.langs{display:none}
+    body{background:#fff; font-size:12pt}
+    section{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body data-lang="zh">
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="mark">JRE Book Project · 分析頁</span>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-setlang="zh" aria-pressed="true">中文</button>
+      <button data-setlang="en" aria-pressed="false">EN</button>
+      <button data-setlang="both" aria-pressed="false">雙語</button>
+    </div>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <div class="kicker">JRE · 2025 英文卷 Set 2 · Scholaria 非本地生入學</div>
+  <h1>
+    <span class="zh">兩半才是一份答案</span>
+    <span class="en">Two halves make one answer</span>
+  </h1>
+  <p class="sub">教學場次（前提層）× Beck 復盤（效果與落實層）</p>
+  <p class="lede">
+    <span class="zh">44 分鐘的教學場次與 Beck 的書面復盤，看似兩種材料、兩個結論 —— 其實是同一道題的<strong>兩半</strong>。場次從不質疑自己的前提，復盤從不質疑政策的前提；合起來才夠。</span>
+    <span class="en">A 44-minute teaching session and Beck's written recall look like two materials with two verdicts. They are the <strong>two halves</strong> of one answer: the session never doubts its own premises, the recall never doubts the policy's.</span>
+  </p>
+  <div class="chips">
+    <span class="chip">前提層 premise</span>
+    <span class="chip">效果層 effects</span>
+    <span class="chip">落實層 implementation</span>
+    <span class="chip hot">10 分鐘工作單</span>
+    <span class="chip hot">4 條規則</span>
+    <span class="chip">教學憑證 instructional warrant</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <div class="sec-head"><span class="num">01</span><h2><span class="zh">兩份材料的分工</span><span class="en">Who covers what</span></h2></div>
+  <p class="sec-en">the session does the premise layer; the recall does everything after it</p>
+
+  <div class="tbl-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th><span class="zh">材料</span><span class="en">Material</span></th>
+          <th><span class="zh">覆蓋</span><span class="en">Covers</span></th>
+          <th><span class="zh">缺口</span><span class="en">Gap</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><span class="zh">教學場次</span><span class="en">Session</span></strong><br><span class="zh" style="font-size:13.5px;color:#6f6b62">44 分鐘 · 95 段</span></td>
+          <td><span class="zh">前提層：這個政策要解決的問題是真的嗎？動機是甚麼？哪些是假設？</span><span class="en">Premises: is the problem real, what is the motive, what is assumed</span></td>
+          <td class="no"><span class="zh">未到 Task 2（最後一句「pass it to AI」）</span><span class="en">Never reaches Task 2</span></td>
+        </tr>
+        <tr>
+          <td><strong><span class="zh">Beck 復盤</span><span class="en">Beck's recall</span></strong><br><span class="zh" style="font-size:13.5px;color:#6f6b62">全卷 100 分鐘</span></td>
+          <td><span class="zh">效果層＋落實層：三個機遇、兩個挑戰、三項 operational features</span><span class="en">Effects and implementation: opportunities, challenges, three operational features</span></td>
+          <td class="no"><span class="zh">從未質疑前提</span><span class="en">Never questions the premise</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <p><span class="zh"><strong>所以她缺少的，不是表達，是前五分鐘。</strong>她自評「蛋糕變大寫得不夠清楚」—— 但真正的距離是：她沒有問「學生人數下降，是否真的是一個問題」。三項措施因此都在優化一個未經檢驗的前提。</span>
+       <span class="en">What she lacks is not expression but the first five minutes. She grades herself down for saying "the cake will grow" unclearly — yet the real distance is that she never asked whether the falling student roll is a problem at all. Her three features therefore optimise an untested premise.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">02</span><h2><span class="zh">五個收斂</span><span class="en">Five convergences</span></h2></div>
+  <p class="sec-en">where the two materials independently point at the same thing</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <div class="tag">① 10 分鐘 · ten minutes</div>
+      <h3><span class="zh">那十分鐘是真的，但工作不一樣</span><span class="en">The ten minutes are real — the work differs</span></h3>
+      <p><span class="zh">教學場次明文：「make up your mind in about 10 minutes」。Beck 也記下十分鐘 —— 但她用來瀏覽，老師用來拷問前提。同一預算，兩種用法，差距就是整篇深度。</span><span class="en">The session says it outright: decide within about ten minutes. Beck recorded the same ten minutes — but browsed with them. Same budget, different job; the difference is the depth of the essay.</span></p>
+    </div>
+
+    <div class="card">
+      <div class="tag">② 收費 · fees</div>
+      <h3><span class="zh">收費假設是樞紐，而它不在資料裏</span><span class="en">The fee assumption is the hinge, and it is not in the data</span></h3>
+      <p><span class="zh">學生發現 data file 只講大學收費，中學沒有；老師確認「that's the kind of assumption we can make」，而且選哪個，整篇論證會不同。Beck 把「非本地生帶來收入」寫進機遇，卻沒有宣告假設。</span><span class="en">The student spots that the data file covers university fees only. The teacher confirms the assumption is yours to make — and the choice changes the whole argument. Beck puts "non-local students bring revenue" in her opportunities without declaring it.</span></p>
+      <p class="quote"><span class="zh">「本文明確假設 ___；若相反，論證會改為 ___。」</span><span class="en">"This paper assumes ___; under the opposite assumption, the argument becomes ___."</span></p>
+    </div>
+
+    <div class="card">
+      <div class="tag">③ 恐懼 · fear</div>
+      <h3><span class="zh">國際學校的恐懼，要拆經濟基礎</span><span class="en">Price the international schools' fear</span></h3>
+      <p><span class="zh">她用課程定位（DSE vs IB）回應；場上學生提同一點，老師沒有接受它作解答，改從<strong>總成本</strong>切入：學費只是其中一項，還有住宿與生活費 —— 「Hong Kong is not an inexpensive city」，差價沒有想像中大。</span><span class="en">She answers with curriculum differentiation (DSE vs IB). The student raises the same point; the teacher does not accept it as a resolution and goes to <strong>total cost</strong>: tuition is one line among boarding and living costs in an expensive city, so the gap is narrower than it looks.</span></p>
+    </div>
+
+    <div class="card">
+      <div class="tag">④ 熟練 · fluency</div>
+      <h3><span class="zh">時間是熟練度，不是深度</span><span class="en">Time is fluency, not depth</span></h3>
+      <p><span class="zh">學生問「有時間想這麼多嗎？」老師答：這套分析「is not exceptional … it's pretty reasonable」。→ 站的 drill 應是<strong>限時微分析</strong>（90 秒一個動作），不是內容測驗。</span><span class="en">The student asks whether there is time to think this much. The answer: this analysis "is not exceptional … it's pretty reasonable." So the site's drills should be <strong>timed micro-analysis</strong>, not content quizzes.</span></p>
+    </div>
+
+    <div class="card" style="grid-column:1/-1">
+      <div class="tag">⑤ 時間分層 · time horizons</div>
+      <h3><span class="zh">short / long / far-reaching 是雙面刃</span><span class="en">Short / long / far-reaching cuts both ways</span></h3>
+      <p><span class="zh">Beck 用三層時間為長期利益辯護（老化 → 人口結構優化）；老師用同一件事反對：政策要十年後才見效，「as a society, we don't have five years to run this kind of long-term experiment」，所以他的替代方案選了大學層面（3–4 年見效）。<strong>同一個材料，兩種評價標準</strong> —— 差別在「可見期內有沒有指標」。</span><span class="en">Beck defends long-term benefit across three horizons. The teacher uses the same fact against her: the effect lands a decade out, and society cannot run a ten-year experiment — so his counter-proposal works at university level, visible in three to four years. Same material, two standards; the difference is whether an indicator is observable inside the horizon.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">03</span><h2><span class="zh">三個尖銳的缺口</span><span class="en">Three sharp gaps</span></h2></div>
+  <p class="sec-en">what each material would have lost without the other</p>
+
+  <div class="grid g3">
+    <div class="card">
+      <div class="tag"><span class="zh">缺口 A</span><span class="en">Gap A</span></div>
+      <h3><span class="zh">她跳過了最貴的五分鐘</span><span class="en">She skipped the most expensive five minutes</span></h3>
+      <p><span class="zh">「before we start considering this proposal as a potential solution to a problem, we need to first ask whether it's a real problem, or … just made up.」她直接把「學生人數下降」當既定問題。</span><span class="en">"Before we consider this proposal as a solution, ask whether it is a real problem, or just made up." She took the falling roll as given.</span></p>
+    </div>
+
+    <div class="card">
+      <div class="tag"><span class="zh">缺口 B</span><span class="en">Gap B</span></div>
+      <h3><span class="zh">她的長遠論點，正是他反對的理由</span><span class="en">Her long-term case is his reason to oppose</span></h3>
+      <p><span class="zh">她寫「長遠改善人口結構」；他說十多年後才見效、社會等不了。不是資料之爭，是<strong>評價標準</strong>之爭。</span><span class="en">She writes long-term demographic improvement; he says it lands too late. Not a dispute about evidence — a dispute about the standard.</span></p>
+    </div>
+
+    <div class="card">
+      <div class="tag"><span class="zh">缺口 C</span><span class="en">Gap C</span></div>
+      <h3><span class="zh">替代方案要同維度可比</span><span class="en">A counter-proposal must compare on the same axis</span></h3>
+      <p><span class="zh">他的替代方案是「擴大<strong>大學</strong>國際生」，理由是同一個維度：3–4 年 vs 10 年。可比的三軸：時間、範圍、成本。</span><span class="en">His alternative expands international students at <strong>university</strong> level — justified on the same axis: three to four years versus ten. Comparability has three axes: time, scope, cost.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">04</span><h2><span class="zh">一個不太舒服的觀察</span><span class="en">One uncomfortable observation</span></h2></div>
+  <p class="sec-en">the ratio that should shape the book</p>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="big">44<span style="font-size:20px"> min</span></div>
+      <div class="lab"><span class="zh">專家思考，只覆蓋 Task 1 的一半</span><span class="en">Expert thinking — and Task 1 is still unfinished</span></div>
+    </div>
+    <div class="stat">
+      <div class="big alt">10<span style="font-size:20px"> min</span></div>
+      <div class="lab"><span class="zh">考生在考場上實際有的時間</span><span class="en">What a candidate actually has in the room</span></div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><span class="zh">所以書的任務不是「把分析寫出來」，而是<strong>把 44 分鐘壓成 10 分鐘的固定動作</strong>。做不到，就重複 recall 記錄的失敗模式：方法講得好聽，考場用不上。</span>
+       <span class="en">So the book's job is not to write the analysis down but to <strong>compress 44 minutes into a ten-minute routine</strong>. Fail that, and we repeat the failure the recall documents: a method that sounds good and dies at the clock.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">05</span><h2><span class="zh">四條規則（候選）</span><span class="en">Four candidate rules</span></h2></div>
+  <p class="sec-en">each one is a move a candidate can make, not a concept to learn</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <div class="tag">R1 · T1</div>
+      <h3><span class="zh">十分鐘前提工作單</span><span class="en">Ten-minute premise worksheet</span></h3>
+      <p><span class="zh">四問：① 宣稱的問題是甚麼 ② 它是真的嗎 ③ 誰因把它定義為「問題」而受益 ④ 哪個假設未被說明</span><span class="en">Four questions: what is the claimed problem; is it real; who benefits from that framing; which assumption is unstated.</span></p>
+    </div>
+    <div class="card">
+      <div class="tag">R2 · 新提案 new</div>
+      <h3><span class="zh">假設宣告句</span><span class="en">Assumption-declaration sentence</span></h3>
+      <p><span class="zh">一句，放第一段末，附「相反假設下論證如何變」。把意外變成方法。</span><span class="en">One sentence, at the end of paragraph one, with the counterfactual. Turns an accident into a method.</span></p>
+    </div>
+    <div class="card">
+      <div class="tag">R3 · T3</div>
+      <h3><span class="zh">恐懼的經濟基礎</span><span class="en">Price every fear</span></h3>
+      <p><span class="zh">每個反對者寫出「具體損失金額／比例／成本結構」，而不是只寫「他們會反對」。</span><span class="en">For each objector, write the amount, ratio or cost structure at stake — not merely that they object.</span></p>
+    </div>
+    <div class="card">
+      <div class="tag">R4 · T3 / T8</div>
+      <h3><span class="zh">長期論點的可見性</span><span class="en">Visibility of long-term claims</span></h3>
+      <p><span class="zh">每個時間層都要寫「在 ___ 年內可觀察到甚麼指標」。寫不出，這一層就刪。</span><span class="en">Every horizon names an indicator observable within it. If you cannot, delete the layer.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">06</span><h2><span class="zh">考場怎麼用：十分鐘工作單</span><span class="en">In the room: the ten-minute worksheet</span></h2></div>
+  <p class="sec-en">R1, expanded into three timed steps</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="t">0–3 分鐘</div>
+      <h3><span class="zh">寫下「它宣稱要解決甚麼」</span><span class="en">Write what it claims to solve</span></h3>
+      <p><span class="zh">一句，抄題幹的措辭，不改寫。若題幹給兩個動機，就寫兩個。</span><span class="en">One line, in the stem's own wording. If the stem gives two motives, write two.</span></p>
+    </div>
+    <div class="step">
+      <div class="t">3–7 分鐘</div>
+      <h3><span class="zh">三問：真嗎？誰受益？假設是甚麼？</span><span class="en">Is it real? Who benefits? What is assumed?</span></h3>
+      <p><span class="zh">每問一句。真→寫一個可觀察的指標；假→這就是你最有力的反駁。誰受益→決定你的讓步段。假設→寫進 R2 的宣告句。</span><span class="en">One line each. Real: name an observable indicator. Fake: that is your strongest objection. Who benefits: decides your concession. Assumption: goes into the R2 sentence.</span></p>
+    </div>
+    <div class="step">
+      <div class="t">7–10 分鐘</div>
+      <h3><span class="zh">定立場，列三個反對者</span><span class="en">Commit, then list three objectors</span></h3>
+      <p><span class="zh">立場定了就不再改。三個反對者各寫一句「他怕的具體損失」—— 這就是 Task 2 措施的來源。</span><span class="en">Once decided, stop re-deciding. For each of three objectors write the concrete loss they fear — that is where Task 2's measures come from.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="num">07</span><h2><span class="zh">五個不要</span><span class="en">Five traps</span></h2></div>
+  <p class="sec-en">each is visible in at least one of the two materials</p>
+
+  <ul class="traps">
+    <li><span class="zh"><strong>不要接受題幹給的問題。</strong>題幹說「學生人數下降」，不等於它是一個值得用政策干預的問題 —— 場次的主軸就是問這一句。</span><span class="en"><strong>Do not accept the stem's problem.</strong> "Falling enrolment" is not automatically a problem worth a policy; that question is the session's spine.</span></li>
+    <li><span class="zh"><strong>不要只寫反對者的立場，要寫他怕多少。</strong>「國際學校怕流失」不是論點；「總成本差距只有 X%」才是。</span><span class="en"><strong>Do not restate the objection; price it.</strong> "International schools fear losing students" is not an argument; "the total-cost gap is only X%" is.</span></li>
+    <li><span class="zh"><strong>不要把長遠利益當加分項。</strong>沒有可見期內指標的長期論點，會被當成「十年後再算」。</span><span class="en"><strong>Do not treat long-term benefit as a bonus.</strong> Without an indicator inside the horizon, it reads as "we will know in ten years."</span></li>
+    <li><span class="zh"><strong>不要用論證代替措施。</strong>Task 2 要 features；「餅會變大」是預測。每個反對者都要連到一項措施。</span><span class="en"><strong>Do not substitute argument for measure.</strong> Task 2 asks for features; "the cake will grow" is a forecast. Every objector needs a measure.</span></li>
+    <li><span class="zh"><strong>不要把已有的政策當自己的發明。</strong>先查再做 —— 引用先例並指出缺口，比分發明更有力。</span><span class="en"><strong>Do not present existing policy as invention.</strong> Check first; citing precedent and naming the gap is stronger than novelty.</span></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <h3 class="serif" style="font-size:17px"><span class="zh">資料出處與提醒</span><span class="en">Sources and caveats</span></h3>
+  <div class="src">
+    <a href="https://otter.ai/u/6BOp9SnZMiqsrvlQPb1OCNELmLk">Otter · Analyzing Middle School Admission Policy（44 min）</a>
+    <a href="https://github.com/tesolchina/jre-hk-guide/blob/main/research/materials/sources/otter-2025-english-scholaria-session.txt">逐字稿（已入庫，學生未具名）</a>
+    <a href="https://github.com/tesolchina/simongtd/blob/main/docs/jre-english-session-vs-recall-27nov.md">分析全文 · markdown</a>
+    <a href="https://github.com/tesolchina/simongtd/blob/main/docs/jre-english-paper-analysis-27nov.md">Beck 英文卷分析</a>
+    <a href="https://github.com/tesolchina/jre-hk-guide/issues/37">Issue #37 · 書稿框架與方法 v2</a>
+  </div>
+
+  <div class="note">
+    <p style="margin:0 0 .6em"><span class="zh"><strong>證據等級：</strong>教學場次屬「教學憑證」—— 可支撐次序、措辭、練習設計，<strong>不可</strong>計入「≥3 份獨立考生記錄」的門檻；場上學生不是 Beck，也沒有提供答卷。</span>
+    <span class="en"><strong>Evidence tier:</strong> the session is an instructional warrant — it supports sequence, wording and drill design, but cannot count toward the "three independent candidate records" gate. The student is not Beck and no script was produced.</span></p>
+    <p style="margin:0"><span class="zh"><strong>一個提醒：</strong>場次最後傾向反對，Beck 選了支持。兩者都不是標準答案 —— 老師自己也說「you can make different assumptions」。所以這份材料示範的是<strong>動作</strong>，不是<strong>結論</strong>；「收生不足的學校應該倒閉」是教師判斷，不是評卷準則。</span>
+    <span class="en"><strong>A caution:</strong> the session leans against, Beck chose support. Neither is the model answer — the teacher says so himself. What this material demonstrates is the <strong>move</strong>, not the <strong>verdict</strong>; "schools that cannot recruit deserve to close" is a teaching judgement, not a marking standard.</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var body = document.body;
+  var saved = null;
+  try { saved = localStorage.getItem("jre-lang"); } catch(e) {}
+  function apply(lang){
+    body.dataset.lang = lang;
+    document.querySelectorAll("[data-setlang]").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.dataset.setlang === lang));
+    });
+    try { localStorage.setItem("jre-lang", lang); } catch(e) {}
+  }
+  document.querySelectorAll("[data-setlang]").forEach(function(b){
+    b.addEventListener("click", function(){ apply(b.dataset.setlang); });
+  });
+  if (saved) apply(saved);
+})();
+</script>
+</body>
+</html>
